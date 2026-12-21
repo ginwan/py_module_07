@@ -35,7 +35,7 @@ def transformed_factory(factory):
     print(evolved.revert())
 
 
-def main():
+def capacitor():
     print("Testing Creature with healing capability")
     healing_factory(HealingCreatureFactory())
 
@@ -44,4 +44,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    capacitor()

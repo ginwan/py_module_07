@@ -24,7 +24,7 @@ def creature_fight(fact1, fact2):
     print(aquabub.attack())
 
 
-def main():
+def battle():
     print("Testing factory")
     test_factory(FlameFactory())
 
@@ -36,4 +36,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    battle()
